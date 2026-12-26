@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const API = process.env.NEXT_PUBLIC_API_URL || (process.env.NODE_ENV === "production" ? "/api" : "http://localhost:8000");
 const btn = "rounded-md px-5 py-3 font-bold focus-visible:outline focus-visible:outline-4 focus-visible:outline-[#ffb000]";
 
 export default function Home() {
