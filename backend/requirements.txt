@@ -1,4 +1,4 @@
-tensorflow>=2.16,<2.21
+ai-edge-litert; sys_platform == "linux"
 fastapi
 uvicorn[standard]
 python-multipart
